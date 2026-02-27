@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kino Qidirish Ilovasi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Asosiy konteyner -->
+    <div class="container">
+        <!-- Header qismi -->
+        <header class="header">
+            <h1>🎬 Kino Qidirish Ilovasi</h1>
+            <p>Sevimli kinolaringizni toping va saqlang</p>
+        </header>
+
+        <!-- Qidiruv qismi -->
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Kino nomini kiriting..." 
+                    class="search-input"
+                >
+                <button id="searchBtn" class="search-btn">Qidirish</button>
+            </div>
+        </div>
+
+        <!-- Tab navigatsiya -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="search">Qidiruv Natijalari</button>
+            <button class="tab-btn" data-tab="favorites">Sevimli Kinolar</button>
+        </div>
+
+        <!-- Loading indikatori -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Yuklanmoqda...</p>
+        </div>
+
+        <!-- Xato xabari -->
+        <div id="error" class="error hidden"></div>
+
+        <!-- Qidiruv natijalari -->
+        <div id="searchResults" class="movies-grid"></div>
+
+        <!-- Sevimli kinolar -->
+        <div id="favoritesSection" class="movies-grid hidden"></div>
+
+        <!-- Kino tafsilotlari modal oynasi -->
+        <div id="movieModal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <div id="movieDetails" class="movie-details"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
